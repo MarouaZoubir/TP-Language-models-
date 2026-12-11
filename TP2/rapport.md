@@ -298,4 +298,3 @@ Both messages are classified correctly:
 - **Text 1** has all the typical spam markers seen in the training data: words like "WINNER!!" and "cash prize", a large amount (£1000), a premium-rate number (09061…), a call to action ("call now to claim") and "T&C apply".
 - **Text 2** is a normal message between friends: informal tone, a concrete appointment, no money and no phone number.
 
-These two cases are deliberately clear-cut. A more convincing test would use borderline messages, such as a legitimate promotion or a spam written casually, which are more likely to be misclassified.
